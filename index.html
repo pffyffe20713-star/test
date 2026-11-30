@@ -738,7 +738,7 @@ html.st-dark img,html.st-dark video,html.st-dark iframe,html.st-dark canvas{filt
 <nav class="st-nav" data-studio="nav">
   <div class="st-nav-in">
     <a class="st-nav-a is-on" href="index.html">오늘의 노래 기록</a>
-    <a class="st-nav-a" href="about-4.html">노래 추천</a>
+    <a class="st-nav-a" href="about.html">노래 추천</a>
     <a class="st-nav-a" href="everyday.html">언제나 들어도 좋은곡</a>
   </div>
 </nav>
@@ -746,79 +746,19 @@ html.st-dark img,html.st-dark video,html.st-dark iframe,html.st-dark canvas{filt
 
 <main>
   <!-- 상단 플레이어 카드 -->
-  <section class="cozy-card st-hero" aria-label="현재 재생 중인 곡">
-    <p class="tp-now" id="playStatus">☁️ NOW PLAYING</p>
-    
-    <div class="tp-vinyl-wrap">
-      <div class="tp-vinyl" id="vinylDisc"></div>
-    </div>
-
-    <h1 class="st-h" id="songTitle">밤편지</h1>
-    <p class="tp-artist" id="songSubtitle">내가 가장 많이 들은 노래 · 아이유</p>
-
-    <div class="tp-prog-wrap">
-      <div class="tp-prog" id="progressBar" title="재생 위치 이동">
-        <i id="progressFill"></i>
-      </div>
-      <div class="tp-time">
-        <span id="currentTime">1:32</span>
-        <span id="totalTime">4:01</span>
-      </div>
-    </div>
-
-    <div class="btn-group">
-      <button type="button" class="st-btn" id="togglePlayBtn">일시정지 ❚❚</button>
-      <a class="st-btn st-btn-sub" href="#list">플레이리스트 ↓</a>
-    </div>
-  </section>
+  
 
   <!-- 플레이리스트 목록 카드 -->
-  <section class="cozy-card" id="list">
-    <h2 class="sec-title">🌷 요즘 반복 재생</h2>
-    <ol class="tp-list" id="playlist">
-      <li class="on" data-index="0">
-        <div>
-          <b>밤편지</b>
-          <span>아이유</span>
-        </div>
-        <time>4:01</time>
-      </li>
-      <li data-index="1">
-        <div>
-          <b>Love wins all</b>
-          <span>아이유</span>
-        </div>
-        <time>4:56</time>
-      </li>
-      <li data-index="2">
-        <div>
-          <b>사건의 지평선</b>
-          <span>윤하</span>
-        </div>
-        <time>4:56</time>
-      </li>
-      <li data-index="3">
-        <div>
-          <b>Dynamite</b>
-          <span>BTS</span>
-        </div>
-        <time>3:19</time>
-      </li>
-    </ol>
-  </section>
+  
 
   <!-- 곡 코멘트 카드 -->
-  <section class="cozy-card">
-    <h2 class="sec-title">🧸 이 노래를 좋아하는 이유</h2>
-    <div class="tp-lyric-box">
-      <p class="tp-lyric" id="songReason">“시험이 끝난 밤, 이어폰 속에서 가장 조용한 위로가 되어 주었다.”</p>
-    </div>
-  </section>
+  
 
   <!-- 맨 밑: 오늘의 랜덤 추천곡 뽑기 & 구글 시트 연동 카드 -->
   
 
-  <p class="st-foot">♪ warm &amp; cozy — keep listening</p>
+  <h2 class="st-h">당신이 좋아하는 노래를 기록해보세요!</h2><p class="st-foot">당신의 노래를 기록하세요!</p>
+  
   
   <div class="st-dset">
     <form class="st-sec st-dform" data-st="dform" data-tab="노래 기록" data-api="https://script.google.com/macros/s/AKfycbxC2OCJ4CL_4s1RQRRD72aWpTy5-q6Vk9p2y3u1Id3XVfj7Ws3hzFdT-2Mot_qe2FGRUA/exec">
@@ -840,6 +780,7 @@ html.st-dark img,html.st-dark video,html.st-dark iframe,html.st-dark canvas{filt
     
     
   </div>
+  
 </main>
 
 
