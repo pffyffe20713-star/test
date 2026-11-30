@@ -446,23 +446,17 @@ html.st-dark img,html.st-dark video,html.st-dark iframe,html.st-dark canvas{filt
 <nav class="st-nav" data-studio="nav">
   <div class="st-nav-in">
     <a class="st-nav-a" href="index.html">오늘의 노래 기록</a>
-    <a class="st-nav-a is-on" href="about-4.html">노래 추천</a>
+    <a class="st-nav-a is-on" href="about.html">노래 추천</a>
     <a class="st-nav-a" href="everyday.html">언제나 들어도 좋은곡</a>
   </div>
 </nav>
 
 <!-- 기록 목록 섹션 (구글 시트 연동: 제목, 가수, 한줄평, 시간(분), createdAt 표시) -->
-<section class="st-sec st-dlist" data-st="dlist" data-tab="노래 기록" data-api="https://script.google.com/macros/s/AKfycbxC2OCJ4CL_4s1RQRRD72aWpTy5-q6Vk9p2y3u1Id3XVfj7Ws3hzFdT-2Mot_qe2FGRUA/exec" data-show="제목,시간(분),가수,한줄평" data-view="card" data-sort="createdAt" data-desc="1" data-limit="50">
-  <div class="st-dl-top">
-    <h2 class="st-h">기록 목록</h2>
-    <button class="st-dl-rf" type="button">↻ 새로고침</button>
-  </div>
-  <div class="st-dl-out" aria-live="polite"></div>
-</section>
+
 
 <main>
   <!-- 오늘의 랜덤 추천곡 뽑기 카드 -->
-  <section class="cozy-card random-bottom-card" id="random-section">
+  <h2 class="st-h">어떤 노래 들을지 고민된다면?</h2><section class="cozy-card random-bottom-card" id="random-section">
     <span class="sheet-status-badge" id="sheetStatusBadge">⏳ 구글 시트 연동 대기 중...</span>
     <h2 class="sec-title" style="justify-content: center;">🎲 오늘의 랜덤 추천곡 뽑기</h2>
     <p class="random-bottom-desc">구글 시트 '노래 기록'에 저장된 노래 중에서 오늘 하루와 어울리는 한 곡을 뽑아드려요.</p>
@@ -472,8 +466,15 @@ html.st-dark img,html.st-dark video,html.st-dark iframe,html.st-dark canvas{filt
     </div>
   </section>
 
-  <p class="st-foot">♪ warm &amp; cozy — keep listening</p>
-</main>
+  <p class="st-foot">오늘의 노래는?</p>
+  
+</main><section class="st-sec st-dlist" data-st="dlist" data-tab="노래 기록" data-api="https://script.google.com/macros/s/AKfycbxC2OCJ4CL_4s1RQRRD72aWpTy5-q6Vk9p2y3u1Id3XVfj7Ws3hzFdT-2Mot_qe2FGRUA/exec" data-show="제목,시간(분),가수,한줄평" data-view="card" data-sort="createdAt" data-desc="1" data-limit="50">
+  <div class="st-dl-top">
+    <h2 class="st-h">기록 목록</h2>
+    <button class="st-dl-rf" type="button">↻ 새로고침</button>
+  </div>
+  <div class="st-dl-out" aria-live="polite"></div>
+</section>
 
 <!-- 오늘의 랜덤 추천곡 뽑기 팝업 (Modal) -->
 <dialog class="random-modal" id="randomModal" aria-labelledby="modalTitle">
